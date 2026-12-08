@@ -35,3 +35,6 @@ python -m http.server 8000
 ```
 
 To publish, upload the contents of this folder to your Netlify site. For Android installation, open the published HTTPS URL in Chrome and choose **Add to Home screen** or **Install app**.
+
+
+Tide forecasts: NOAA CO-OPS predictions for Steinhatchee River entrance (8727695) and Suwannee, Salt Creek (8727577). NOAA subordinate stations provide high/low predictions; the 24-hour curve between extrema is a visual interpolation. Tide predictions are astronomical and not navigation guidance.
